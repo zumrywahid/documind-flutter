@@ -1,4 +1,4 @@
-/// Domain models matching the Go backend API responses.
+// Domain models matching the Go backend API responses.
 
 class Document {
   final String id;
