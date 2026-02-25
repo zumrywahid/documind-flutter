@@ -2,6 +2,19 @@
 
 Mobile client for the DocuMind AI Document Intelligence platform. Scan, organize, search, and chat with your documents — all from your phone.
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshot/home.png" width="200" />
+  <img src="screenshot/documents.png" width="200" />
+  <img src="screenshot/scanner.png" width="200" />
+  <img src="screenshot/chat.png" width="200" />
+</p>
+
+| Home | Documents | Scanner | Chat |
+|:----:|:---------:|:-------:|:----:|
+| Dashboard with stats and quick actions | Document list with status | Camera, gallery, and file upload | AI chat with your documents |
+
 ## Features
 
 - **Document Library** — Browse, upload, and manage documents with status tracking
